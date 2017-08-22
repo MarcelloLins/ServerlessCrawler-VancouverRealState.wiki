@@ -27,10 +27,10 @@ At the "handler and role" section, you'll want to type "bootstraper.bootstrap_ci
 
 The last setup is to add the "Environment Variables" to your lambda function. For that, add the following entries as "variable name" and "value":
 
-home_page -> https://www.rew.ca/sitemap/real-estate
-region_name -> us-east-1
-table_name -> rew_ca_neighborhood_urls
-target_province -> bc
+* home_page -> https://www.rew.ca/sitemap/real-estate
+* region_name -> us-east-1
+* table_name -> rew_ca_neighborhood_urls
+* target_province -> bc
 
 Save your function, and test it. You should see the output logs as you test it, showing that your function is iterating through BC cities. Awesome, onto the next function !
 
