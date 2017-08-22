@@ -45,3 +45,16 @@ For the Environment Variables, I have set:
 * table_name -> rew_ca_urls (name of your next DynamoDB Table, yours may varie)
 
 ## ListingsScraper Lambda Setup
+For your Last lambda function, repeat the steps below to create a new function using the file "ListingScraper.zip" and set it's trigger to be the DynamoDB table named "rew_ca_urls" so as the Handler to be "scraper.process_dynamo_stream".
+Set the timeout to 1 minute and Save it.
+
+For the last set of Environment Variables you'll have to set it to your own values (based on your RDS credentials, port, host etc), but here are the variables you have to define:
+
+* charset -> utf8mb4
+* password -> YOUR_PASSWORD
+* host -> YOUR_ENDPOINT
+* user -> YOUR RDS USER
+* db -> YOUR DATABASE NAME
+
+After that's good and done, you can save your function.
+Refer to the "How do I run this" section for more on how to run and validate your crawler outputs.
