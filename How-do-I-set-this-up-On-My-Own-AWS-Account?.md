@@ -18,6 +18,6 @@ Have in mind that you can adjust the capacity (read/write) of your DynamoDB tabl
 Finally, you'll have to define a TTL (time to live) mechanism for each DynamoDB table (so that your tables can clean themselves up for free, during each execution). To do that, click on one table at a time, go to "items" and click on "Actions" -> "Manage TTL". Whenever it asks for a field name, simply type "ttl" (without the quotes, all in lower case). The records that this code inserts into dynamo, will contain a field named "ttl" with a properly filled value set for each record (so that It can expire properly).
 
 # Lambda Setup
-The setup for the Lambda Functions is the bigger of the 3, but it's far from being hard. Luckily, AWS Lambda allows you to upload a .zip package for each lambda function (which is why I have provided [this folder](https://github.com/MarcelloLins/ServerlessCrawler-VancouverRealState/tree/master/Lambda_Setup%20(ZIP%20Packages%20for%20each%20function) containing the .zips you'll want to upload to each Lambda Function)
+The setup for the Lambda Functions is the bigger of the 3, but it's far from being hard. Luckily, AWS Lambda allows you to upload a .zip package for each lambda function (which is why I have provided [this folder](https://github.com/MarcelloLins/ServerlessCrawler-VancouverRealState/tree/master/Lambda_Setup%20-%20ZIP%20Packages%20for%20each%20function) containing the .zips you'll want to upload to each Lambda Function)
 
 
