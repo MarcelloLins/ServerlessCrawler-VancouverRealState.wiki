@@ -20,4 +20,22 @@ Finally, you'll have to define a TTL (time to live) mechanism for each DynamoDB 
 # Lambda Setup
 The setup for the Lambda Functions is the bigger of the 3, but it's far from being hard. Luckily, AWS Lambda allows you to upload a .zip package for each lambda function (which is why I have provided [this folder](https://github.com/MarcelloLins/ServerlessCrawler-VancouverRealState/tree/master/Lambda_Setup%20-%20ZIP%20Packages%20for%20each%20function) containing the .zips you'll want to upload to each Lambda Function)
 
+## Bootstrapper Lambda Setup
+Create a new Function -> Author From Scratch (Pick no blueprint) -> Add no Trigger -> Name your lambda any way you want (E.G: Bootstrapper) and pick Python 2.7 as the runtime. Where it says "Code Entry Type" click on the the first option and change it to "Upload .zip file" -> Browse your Bootstrapper.zip file and upload it.
+
+At the "handler and role" section, you'll want to type "bootstraper.bootstrap_cities_page" (which represents the FILE NAME and the FUNCTION WITHIN THAT FILE on the .zip that Lambda will use as a "main" entry point). Lastly, make the timeout for this function 3 or 4 minutes, and create it (or save it). If after saving it, Lambda shows a python code on it's inline editor, you should be good.
+
+The last setup is to add the "Environment Variables" to your lambda function. For that, add the following entries as "variable name" and "value":
+
+home_page -> https://www.rew.ca/sitemap/real-estate
+region_name -> us-east-1
+table_name -> rew_ca_neighborhood_urls
+target_province -> bc
+
+Save your function, and test it. You should see the output logs as you test it, showing that your function is iterating through BC cities. Awesome, onto the next function !
+
+## SearchResultsPaginator Lambda Setup
+
+
+
 
