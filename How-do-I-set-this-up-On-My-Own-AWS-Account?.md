@@ -17,7 +17,8 @@ Have in mind that you can adjust the capacity (read/write) of your DynamoDB tabl
 
 Finally, you'll have to define a TTL (time to live) mechanism for each DynamoDB table (so that your tables can clean themselves up for free, during each execution). To do that, click on one table at a time, go to "items" and click on "Actions" -> "Manage TTL". Whenever it asks for a field name, simply type "ttl" (without the quotes, all in lower case). The records that this code inserts into dynamo, will contain a field named "ttl" with a properly filled value set for each record (so that It can expire properly).
 
-
+# Setting up Lambda
+The Lambda Setup is the longest one, but it's not hard by any mean. Lambda allows you to upload a .zip package to serve as the lambda function itself (which is what you'll want to do to make your life easier). I have provided these packages 
 
 
 
