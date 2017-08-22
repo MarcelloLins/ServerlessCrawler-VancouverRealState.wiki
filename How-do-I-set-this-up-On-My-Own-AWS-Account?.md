@@ -36,6 +36,12 @@ Save your function, and test it. You should see the output logs as you test it, 
 
 ## SearchResultsPaginator Lambda Setup
 
+Repeat the steps above to create a function called SearchResultsPaginator (picking the proper .zip file I have provided, not the Bootstrapper.zip this time). Set the same timeout (4 minutes), but make sure that the handler name is "search_result_scraper.paginate_through_search_page".
 
+As the trigger for this function, add the DynamoDB Table named "rew_ca_neighborhood_urls", and make it "Batch Size = 5".
+For the Environment Variables, I have set:
 
+* region_name -> us-east-1
+* table_name -> rew_ca_urls (name of your next DynamoDB Table, yours may varie)
 
+## ListingsScraper Lambda Setup
